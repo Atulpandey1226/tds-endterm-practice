@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TDS end-term practice</title>
+<meta name="description" content="Practice papers for the IIT Madras Tools in Data Science end-term, one folder per term.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600&family=Source+Sans+3:wght@400;600&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+/* One short column: a title and one card per term. */
+:root {
+  --paper: #fbfaf8; --card: #ffffff; --ink: #1b2024; --muted: #5c666d;
+  --rule: #d8d6cf; --accent: #0f5b60;
+  --font-display: "Spectral", Georgia, serif;
+  --font-body: "Source Sans 3", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #15191b; --card: #1c2123; --ink: #e6e5e0; --muted: #9aa5a8;
+    --rule: #333b3e; --accent: #5fc8c4; color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--font-body); font-size: 17px; line-height: 1.6; }
+.wrap { max-width: 640px; margin: 0 auto; padding: 56px 20px 80px; }
+h1 { font-family: var(--font-display); font-size: 2rem; margin: 0 0 10px; text-wrap: balance; }
+.eyebrow { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); margin-bottom: 12px; }
+p.lede { color: var(--muted); margin: 0 0 32px; }
+.terms { display: flex; flex-direction: column; gap: 14px; }
+a.term { display: block; border: 1px solid var(--rule); background: var(--card); padding: 18px 20px; text-decoration: none; color: inherit; }
+a.term:hover, a.term:focus-visible { border-color: var(--accent); outline: none; }
+.term h2 { font-family: var(--font-display); font-size: 1.2rem; margin: 0 0 4px; }
+.term .meta { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin-bottom: 8px; }
+.term p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+.soon { border-style: dashed; }
+.soon .meta { color: var(--muted); }
+footer { margin-top: 40px; font-size: 0.85rem; color: var(--muted); }
+footer a { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Unofficial · IIT Madras BS</div>
+  <h1>Tools in Data Science — end-term practice</h1>
+  <p class="lede">Practice papers in the real end-term format: mostly MCQ and MSQ, with a smaller subjective part. One folder per term.</p>
+
+  <div class="terms">
+    <a class="term" href="/Sept26/">
+      <div class="meta">Sept 26 term · end-term 10 Jan 2027</div>
+      <h2>120 objective questions + 14 subjective</h2>
+      <p>MCQ and MSQ grouped by syllabus weeks 1–8 with explanations and a running score, then spot-the-anomaly, scenarios, essays and "what did you learn", each with a marking scheme.</p>
+    </a>
+    <div class="term soon">
+      <div class="meta">Jan 27 term · end-term around March 2027</div>
+      <h2>Not started yet</h2>
+      <p>Empty until the Jan 2027 term's syllabus is out. Same structure will go in <code>/Jan27/</code>.</p>
+    </div>
+  </div>
+
+  <footer>
+    Source: <a href="https://github.com/Atulpandey1226/tds-endterm-practice">github.com/Atulpandey1226/tds-endterm-practice</a>. Not affiliated with IIT Madras; question formats are inferred from course announcements, answers are my own.
+  </footer>
+</div>
+</body>
+</html>
