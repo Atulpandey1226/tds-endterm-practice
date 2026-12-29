@@ -2,10 +2,11 @@
 
 In-person, no AI, no notes. 20% of the grade.
 
-- `index.html` — the practice page. Part I renders the objective bank with
-  instant feedback, a week filter and a running score; Part II holds the
-  subjective questions with model answers and marking schemes.
-- `bank.js` — 120 objective questions (96 MCQ, 24 MSQ) tagged by syllabus week.
+- `index.html` — the whole paper in one file. Part I renders the objective bank
+  (120 questions: 96 MCQ, 24 MSQ, tagged by syllabus week) with instant feedback,
+  a week filter and a running score; Part II holds the subjective questions with
+  model answers and marking schemes. The bank is the `BANK` array in the
+  `<script id="bank-data">` block.
 
 Coverage follows the 2026-09 syllabus:
 

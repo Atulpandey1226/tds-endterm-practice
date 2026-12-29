@@ -12,11 +12,12 @@ One folder per term.
 | [`Jan27/`](Jan27/) | 2027-01 | around March 2027 | empty until the syllabus is out |
 
 Live: deployed as a static site (see `vercel.json`). Open `Sept26/index.html`
-locally and it works the same — no build step, no dependencies.
+locally and it works the same — no build step, no dependencies, one file.
 
 ## Adding questions
 
-Objective questions live in `Sept26/bank.js` as one array. Each entry:
+Objective questions live in `Sept26/index.html`, in the `<script id="bank-data">`
+block near the end, as one `BANK` array. Each entry:
 
 ```js
 { w: 4,                 // syllabus week, 1-8
@@ -29,7 +30,11 @@ Objective questions live in `Sept26/bank.js` as one array. Each entry:
 ```
 
 The page renders whatever is in the array, so adding a question needs no other
-change. Subjective questions are plain HTML sections in `Sept26/index.html`.
+change. Subjective questions are plain HTML sections in the same file.
+
+The bank is kept inline rather than in a separate `bank.js` on purpose: the site
+serves pages without a trailing slash, so a relative script path would resolve
+against the site root and 404.
 
 ## Not affiliated with IIT Madras
 
